@@ -1,0 +1,30 @@
+=== PART 1: EXACT RATIONAL ALGEBRAIC IDENTITIES (THEOREM 1 & 2.1) ===
+[PASS] Exact Q[w] division for T_n (n=2..20): R(w)==1 and Q_n = T_n + w*T_n'/n^2
+[PASS] Exact Q[w] division for 24 Shabat polynomials B(n,k) (3<=n<=10): R==1 and Q identity
+[PASS] Positive control (z^n - 1, n=2..12): R==1 and Q = ((n+1)z^n - 2)/n
+[PASS] Negative control 1 (non-Shabat z^3+3z-2): deg(R)=1 != 0 (R != const, rejected as expected)
+
+=== PART 2: SINGULARITY-FREE JOUKOWSKY INTEGRALS & BOUNDS (THEOREMS 2, 3, 4) ===
+[PASS] Exact constant L_inf = (16/pi)K(1/sqrt(2)) = (4/pi)L(z^2-1) = 9.442724792129
+[PASS] Exact C_beta identity: I_c1+I_w2=2.622057554292 == sqrt(2)K(1/sqrt(2))=2.622057554292 => C_beta=2.000000000000
+       Exact C_L = 1.783338666368
+  n=  2: L=7.4162987092, |E[Q]|=5.16e-16, beta=2.0000000000, n^2(b-1)-2ln(n)=+2.613706, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.945906
+  n=  3: L=7.9224831939, |E[Q]|=2.15e-16, beta=1.5268182932, n^2(b-1)-2ln(n)=+2.544140, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.891609
+  n=  4: L=8.2210505611, |E[Q]|=3.85e-16, beta=1.3312431756, n^2(b-1)-2ln(n)=+2.527302, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.868680
+  n=  5: L=8.4197935374, |E[Q]|=1.00e-17, beta=1.2297019901, n^2(b-1)-2ln(n)=+2.523674, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.856782
+  n=  6: L=8.5621103273, |E[Q]|=1.59e-16, beta=1.1696532817, n^2(b-1)-2ln(n)=+2.523999, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.849774
+  n=  8: L=8.7528744507, |E[Q]|=8.32e-16, beta=1.1044727354, n^2(b-1)-2ln(n)=+2.527372, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.842210
+  n= 10: L=8.8751699389, |E[Q]|=7.65e-17, beta=1.0713600131, n^2(b-1)-2ln(n)=+2.530831, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.838393
+  n= 15: L=9.0488289916, |E[Q]|=5.28e-16, beta=1.0353460403, n^2(b-1)-2ln(n)=+2.536759, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.834271
+  n= 20: L=9.1408124450, |E[Q]|=2.90e-15, beta=1.0213288311, n^2(b-1)-2ln(n)=+2.540068, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.832678
+  n= 40: L=9.2862843334, |E[Q]|=1.13e-15, beta=1.0062016837, n^2(b-1)-2ln(n)=+2.544935, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.830970
+  n= 80: L=9.3629121807, |E[Q]|=1.23e-15, beta=1.0017673460, n^2(b-1)-2ln(n)=+2.546961, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.830473
+  n=160: L=9.4023678842, |E[Q]|=5.47e-16, beta=1.0004960180, n^2(b-1)-2ln(n)=+2.547713, n^2(2^(1/n)L-Linf)-CL*ln(n)=+2.830332
+[PASS] All L(C_n), |E[Q_n]|=0, beta(C_n)>max(1,4/n), and n^2 C_1(n)>1.25 bounds hold for n in [2..160]
+[PASS] IBP identity n*I_2(n) = pos + neg (tol 1e-10) and N_-(n) < 2(sqrt(2)-1) = 0.828427 for n=2,3,4,5,8,12
+[PASS] Asymptotic O(1/n^2) residuals stabilized for n=20..160: beta-res spread=0.00764, L-res spread=0.00235
+[PASS] Negative control 2 (tampered C_beta=1.0): residual drifts by +2.0871 (>2.0) on n=20..160 (rejected as expected)
+[PASS] Negative control 3 (tampered claim L(C_n) > L_inf): rejected at all tested n
+[PASS] Positive control 2: L(z^n - 1) Gamma formula matches smooth quadrature (tol 1e-12) and strictly exceeds L(C_n) for n=3..6
+
+Completed in 0.04s | Failures: 0

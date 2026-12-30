@@ -1,0 +1,21 @@
+=== INDEPENDENT Z-PLANE VERIFICATION (METHOD 2: ABERTH-EHRLICH ROOT-FINDING) ===
+  C_2: L2=7.4162987092 (diff 1.66e-12), |E[Q]|=2.23e-13, beta2=2.0000000000 (diff 2.24e-13), R-1 err=0.00e+00
+  C_3: L2=7.9224831939 (diff 2.00e-12), |E[Q]|=2.07e-14, beta2=1.5268182932 (diff 1.33e-13), R-1 err=4.44e-16
+  C_4: L2=8.2210505611 (diff 2.18e-12), |E[Q]|=2.22e-14, beta2=1.3312431756 (diff 8.73e-14), R-1 err=8.88e-16
+  C_5: L2=8.4197935374 (diff 2.24e-12), |E[Q]|=3.18e-14, beta2=1.2297019901 (diff 6.08e-14), R-1 err=7.55e-15
+  C_6: L2=8.5621103273 (diff 2.43e-12), |E[Q]|=2.39e-15, beta2=1.1696532817 (diff 4.55e-14), R-1 err=5.33e-14
+  C_7: L2=8.6692358870 (diff 2.28e-12), |E[Q]|=4.25e-14, beta2=1.1309665137 (diff 3.06e-14), R-1 err=1.62e-13
+  C_8: L2=8.7528744507 (diff 2.51e-12), |E[Q]|=4.72e-14, beta2=1.1044727354 (diff 3.75e-14), R-1 err=5.33e-13
+[PASS] Independent z-plane integration matches Joukowsky Method 1 on C_2..C_8 (tol 1e-8)
+  B(4,1): L=9.30548707, |E[Q]|=1.40e-07, beta=1.17750877 (> 4/4=1.000000), R-1 err=4.61e-13
+  B(5,2): L=9.25572085, |E[Q]|=6.14e-08, beta=1.11733474 (> 4/5=0.800000), R-1 err=8.92e-12
+  B(6,3): L=9.86155761, |E[Q]|=1.34e-07, beta=1.01181476 (> 4/6=0.666667), R-1 err=1.57e-11
+[PASS] Independent z-plane check of Shabat B(4,1), B(5,2), B(6,3): R==1, E[Q]==0, beta > 4/n
+  Positive ctrl z^2-1: L=7.4162987092 (exact 7.4162987092, err 1.51e-12), |E[Q]|=2.06e-13, beta=2.0000000000 (4/n=2.0000000000)
+  Positive ctrl z^3-1: L=9.1797242130 (exact 9.1797242223, err 9.31e-09), |E[Q]|=6.76e-10, beta=1.3333333342 (4/n=1.3333333333)
+  Positive ctrl z^4-1: L=11.0700175324 (exact 11.0700205173, err 2.98e-06), |E[Q]|=1.35e-07, beta=1.0000002022 (4/n=1.0000000000)
+[PASS] Positive control (z^n - 1, n=2,3,4): z-plane integration reproduces exact L and beta = 4/n
+  Negative ctrl C_3(z)+0.3: |R_1|=0.755953 (nonzero!), |E[Q]|=0.158373 (nonzero!)
+[PASS] Negative control (non-Shabat C_3(z)+0.3): fails R==1 and fails E[Q]==0 as expected
+
+Independent verification completed in 0.17s | Failures: 0
